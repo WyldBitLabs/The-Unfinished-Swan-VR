@@ -1,28 +1,46 @@
 # The Unfinished Swan VR
 
-Free, unofficial OpenXR mod for [The Unfinished Swan on Steam](https://store.steampowered.com/app/1206430/The_Unfinished_Swan/) · **Public beta v0.2.4** · [Deutsch](README.de.md)
+Free, unofficial OpenXR mod for [The Unfinished Swan on Steam](https://store.steampowered.com/app/1206430/The_Unfinished_Swan/) · **Beta v0.2.5** · [Deutsch](README.de.md)
 
-**[Download SwanVR-0.2.4.zip](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.4/SwanVR-0.2.4.zip)** · [Release notes](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/tag/v0.2.4) · [Controls](#controls) · [Report a problem](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/issues)
+**[Download SwanVR-0.2.5.zip](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.5/SwanVR-0.2.5.zip)** · [Release notes](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/tag/v0.2.5) · [Touch Controls](#touch-controls) · [Report a problem](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/issues)
 
-Throw paint with your right hand while looking around the room. Each eye gets its own view of the world, with six degrees of head tracking. The storybook and movies appear on a virtual screen. Balloon messages sit just below the center of your view.
+## Features
+
+- **Explore in stereo 3D.** Lean around the tower and look down into the canals with full head tracking. Set the resolution per eye independently of your monitor.
+- **Throw paint with your right hand.** Aim independently of your gaze. Fire once per trigger press or switch to **On release** to throw with a hand motion. Toggle the aim dot in VR Settings.
+- **Set your walking pace.** Adjust normal and fast walking separately, swap the grips for fast walking and pause, and choose a snap turn angle from 10° to 90°.
+- **Read the storybook in VR.** Adjust the width of the screen for books and movies. Keep it in front of you or fix it in the room. Balloon hints appear on a shared plane for both eyes.
+- **Change settings in the headset.** Press **Y** to adjust all nine options. Save with **A** to keep them for your next session.
+
+## Updates
+
+**v0.2.5 · VR Settings now follow the game language**
+
+Choose German in the game for a German menu. Every other language uses English. With automatic selection, the menu follows the game's Steam language. This covers all labels, values, button prompts, error messages and decimal separators.
+
+**Earlier updates and bug fixes included in this release**
+
+- **v0.2.4** · Holding the stick no longer causes automatic acceleration. A grip controls fast walking. Ladder movement stays aligned when you look around, and the camera limits sideways movement near detected walls.
+- **v0.2.3** · Fixed the unresponsive **Continue** screen and uneven head tracking when the desktop window loses focus while VR input stays active.
+- **v0.2.2** · Fixed a crash when rendering paint splashes near the Watchtower gate. The fix applies wherever the game uses the same paint renderer.
+- **v0.2.1** · Aligned balloon messages and their backgrounds in both eyes so the text is easier to read.
+- **v0.2.0** · Added the in-headset settings menu, adjustable per-eye resolution and two screen modes for the storybook and movies.
 
 | Revealing the tower | The canals | VR settings |
 |:---:|:---:|:---:|
 | [![Black paint reveals a chandelier and balustrade](tower.png)](tower.png) | [![A canal and the road to the gate](canals.png)](canals.png) | [![Walking speed and grip options](settings.png)](settings.png) |
-
-*In-game captures with simulated tracking. The first two show one eye from development builds 0.2.2 and 0.2.3. The settings panel is from 0.2.4.*
 
 ## Installation
 
 You need the Windows x64 Steam game, an active PC OpenXR runtime and two controllers with the Oculus Touch input profile. This version targets **Steam build 5622411**, `TUS.exe` 1.0.0.1, Direct3D 11.
 
 1. Close the game. In Steam, right-click **The Unfinished Swan → Manage → Browse local files**.
-2. Download **[SwanVR-0.2.4.zip](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.4/SwanVR-0.2.4.zip)** under **Assets**. GitHub’s automatic source archives contain only the guides and screenshots.
+2. Download **[SwanVR-0.2.5.zip](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.5/SwanVR-0.2.5.zip)** under **Assets**. GitHub’s automatic source archives contain only the guides and screenshots.
 3. Extract the ZIP so that `dinput8.dll` and the `SwanVR` folder sit directly next to `TUS.exe`. The OpenXR loader is included. If another mod uses `dinput8.dll`, stop before overwriting it. When updating SwanVR, keep your own `SwanVR/SwanVR.ini`.
 4. Connect your headset and controllers, then press **Play** in Steam. No launch options are needed. If the headset connects late, focus the game window and press **F9**.
 5. Look straight ahead and click both sticks together. At the book, press **A** to confirm. The first room starts almost entirely white. Aim at a wall and squeeze the right trigger.
 
-## Controls
+## Touch Controls
 
 | Touch controller | Action |
 |---|---|
@@ -35,19 +53,11 @@ You need the Windows x64 Steam game, an active PC OpenXR runtime and two control
 | Y on the left controller | Open VR settings. F8 also works in the active game window |
 | Both stick clicks together | Recenter |
 
-## VR settings
+## VR Settings
 
-The VR panel is in German. **Y** opens it without pausing the game. Move the left stick up or down to select a row and left or right to adjust it. **A** saves, **B** cancels. Release held controls before continuing.
+Press **Y** to open the menu. The game keeps running. Use the left stick ↑ ↓ to select a row and ← → to adjust it. **A** saves and **B** cancels.
 
-- **Gehtempo / Schnellgehen** set normal and fast movement separately. From the first row, move up three times to reach walking speed. Defaults are 1.6 and 3.2 m/s on level ground at full stick travel. Holding the stick no longer triggers automatic acceleration. **Griffe** swaps the fast and pause grips.
-- **Spielwelt pro Auge** starts at 2160 × 2160 per eye. Lower it if frame times are uneven. **Buch und Filme** switches between a screen that follows your view and one anchored in the room. **Breite der Leinwand** changes its width.
-- **Drehschritt** changes the turn angle. **Zielpunkt** toggles the aiming dot. For a motion-based throw, set **Werfen** to **Beim Loslassen**, hold the trigger and release it during the throw. Keep hold of the controller and use the wrist strap.
-
-## Playing tips and beta limits
-
-- Face the middle of a ladder and hold the left stick forward. If a rail blocks you, back up and line up between the rails. At the Chapter 2 canal exit, a small move to the left near the top can help clear the lip.
-- If a narrow passage feels off-center, recenter in your normal playing position. Horizontal head travel relative to the character is limited to 38 cm and shortened near detected walls. Very close surfaces may still clip.
-- The latest movement and ladder changes were tested in the Steam game with simulated OpenXR poses and inputs. A full headset playthrough is still pending. If you encounter a problem, include the chapter, headset, runtime and steps to reproduce it. Remove personal details before sharing log excerpts.
+**Walk speed** and **Fast walk speed** default to 1.6 and 3.2 m/s. **Grips** swaps the fast walk and pause buttons. For a motion throw, set **Throw** to **On release** and release the trigger during the throw. Keep hold of the controller.
 
 ## Back to the monitor
 
