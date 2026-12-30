@@ -1,18 +1,28 @@
 # The Unfinished Swan VR
 
-Kostenlose, inoffizielle OpenXR-Mod für [The Unfinished Swan auf Steam](https://store.steampowered.com/app/1206430/The_Unfinished_Swan/) · **Beta v0.2.5** · [English](README.md)
+Kostenlose, inoffizielle OpenXR-Mod für [The Unfinished Swan auf Steam](https://store.steampowered.com/app/1206430/The_Unfinished_Swan/) · **Beta v0.2.7** · [English](README.md)
 
-**[SwanVR-0.2.5.zip herunterladen](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.5/SwanVR-0.2.5.zip)** · [Versionshinweise](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/tag/v0.2.5) · [Touch-Steuerung](#touch-steuerung) · [Problem melden](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/issues)
+**[SwanVR-0.2.7.zip herunterladen](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.7/SwanVR-0.2.7.zip)** · [Versionshinweise](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/tag/v0.2.7) · [Touch-Steuerung](#touch-steuerung) · [Problem melden](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/issues)
 
 ## Features
 
 - **Die Welt in Stereo-3D erkunden.** Schau dich im Turm um oder beuge dich über den Kanal. Die Ansicht folgt deinen Kopfbewegungen. Die Auflösung pro Auge lässt sich unabhängig vom Monitor einstellen.
 - **Farbe mit der rechten Hand werfen.** Ziele unabhängig von deiner Blickrichtung. Wirf pro Druck auf den Abzug einen Farbball oder wähle **Beim Loslassen** für einen Wurf mit Handbewegung. Der Zielpunkt lässt sich ausblenden.
+- **Den Schlauch in Kapitel 2 bedienen.** Mit **X** die Düse aufnehmen, mit der rechten Hand zielen und den **rechten Abzug** halten, um die Ranken zu bewässern.
 - **Dein eigenes Tempo wählen.** Stelle Gehtempo und Schnellgehen getrennt ein, tausche die Griffe für Schnellgehen und Pause und wähle den Drehschritt zwischen 10° und 90°.
 - **Das Buch in VR lesen.** Die Leinwand für Buch und Filme lässt sich in der Breite anpassen. Sie folgt deinem Blick oder bleibt fest im Raum. Ballonhinweise erscheinen für beide Augen auf einer gemeinsamen Fläche.
 - **Direkt in der Brille einstellen.** Mit **Y** erreichst du alle neun Optionen. Mit **A** speicherst du sie auch für den nächsten Start.
 
 ## Updates
+
+**v0.2.7 · Ranken in beiden Augen und volle Sprungweite**
+
+- Kahle Ranken und Blätter verwenden jetzt eine gemeinsame Sichtbarkeitsprüfung für beide Augen. Das behebt den Fehler, bei dem ganze Gruppen nur in einem Auge sichtbar waren oder beim Kopfdrehen verschwanden.
+- Das Gehtempo begrenzt die Sprungweite nicht mehr. Schau von der Rankenwand zum Ziel, drücke **A** und halte den **linken Stick ganz nach vorne**. Nach der Landung gilt wieder das eingestellte Gehtempo. Der Schnellgehgriff ist für den Sprung optional.
+
+**v0.2.6 · Schlauch in Kapitel 2 (in v0.2.7 enthalten)**
+
+Die Düse folgt der rechten Hand und spritzt in die Richtung, in die du zielst. Halte den Abzug für einen durchgehenden Wasserstrahl, auch im Modus **Beim Loslassen**. Bei Trackingverlust stoppt das Wasser und die Düse verschwindet. Sobald die Hand wieder erkannt wird, den Abzug lösen und erneut drücken.
 
 **v0.2.5 · Die VR-Einstellungen folgen der Spielsprache**
 
@@ -35,7 +45,7 @@ Bei deutscher Spielsprache erscheint das Menü auf Deutsch, bei allen anderen Sp
 Du brauchst die Windows-Version auf Steam (x64), eine aktive OpenXR-Laufzeit am PC und zwei Controller mit dem Oculus-Touch-Eingabeprofil. Die Mod ist für **Steam-Build 5622411**, `TUS.exe` 1.0.0.1 und Direct3D 11 ausgelegt.
 
 1. Spiel schließen. In Steam mit der rechten Maustaste auf **The Unfinished Swan → Verwalten → Lokale Dateien durchsuchen** klicken.
-2. Unter **Assets** die Datei **[SwanVR-0.2.5.zip](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.5/SwanVR-0.2.5.zip)** herunterladen. Die automatischen Quellcodearchive von GitHub enthalten nur die Anleitungen und Bilder.
+2. Unter **Assets** die Datei **[SwanVR-0.2.7.zip](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.7/SwanVR-0.2.7.zip)** herunterladen. Die automatischen Quellcodearchive von GitHub enthalten nur die Anleitungen und Bilder.
 3. Das ZIP so entpacken, dass `dinput8.dll` und der Ordner `SwanVR` direkt neben `TUS.exe` liegen. Der OpenXR-Loader ist enthalten. Falls eine andere Mod bereits eine `dinput8.dll` verwendet, vor dem Überschreiben abbrechen. Beim Aktualisieren von SwanVR die eigene `SwanVR/SwanVR.ini` behalten.
 4. Headset und Controller verbinden, dann in Steam auf **Spielen** klicken. Startoptionen sind nicht nötig. Falls die Brille erst später verbunden wird, das Spielfenster aktivieren und **F9** drücken.
 5. Geradeaus schauen und beide Sticktasten gleichzeitig drücken. Im Buch mit **A** bestätigen. Der erste Raum ist fast ganz weiß. Auf eine Wand zielen und den rechten Abzug drücken.
@@ -46,7 +56,8 @@ Du brauchst die Windows-Version auf Steam (x64), eine aktive OpenXR-Laufzeit am 
 |---|---|
 | Linker Stick | In Blickrichtung gehen oder im Menü navigieren |
 | Rechter Stick nach links / rechts | Schrittweise drehen, anfangs um 30°. Zwischen Drehungen loslassen |
-| Rechter Abzug | Mit rechts zielen und pro Druck einmal werfen |
+| Rechter Abzug | Pro Druck einmal werfen. Beim Schlauch zum Spritzen halten, zum Stoppen loslassen |
+| X links | Düse an der Trommel aufnehmen oder zurücklegen |
 | Linken Griff halten | Schnellgehen. Loslassen wechselt zum Gehtempo zurück |
 | Rechter Griff | Pause oder weiterspielen |
 | A / B | Springen oder bestätigen / zurück |
