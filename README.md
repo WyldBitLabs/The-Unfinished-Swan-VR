@@ -15,21 +15,9 @@ Free, unofficial OpenXR mod for [The Unfinished Swan on Steam](https://store.ste
 
 ## Updates
 
-**v0.2.7 · Stereo vines and jump distance**
-
-- Bare stems and leaves now use the same visibility check for both eyes. This fixes entire groups vanishing from one eye or popping in and out when you turn your head.
-- Walk speed no longer limits jump distance. To jump from a vine wall, look at your target, press **A** and hold the **left stick fully forward**. Your selected pace resumes when you land. The fast-walk grip is optional.
-
-**v0.2.6 · Chapter 2 fire hose (included in v0.2.7)**
-
-The nozzle now follows your right hand and sprays where you aim. Hold the trigger for a continuous stream, even with **On release** selected. If tracking drops out, the stream stops and the nozzle disappears. Release the trigger and press again once tracking returns.
-
-**v0.2.5 · VR Settings now follow the game language**
-
-Choose German in the game for a German menu. Every other language uses English. With automatic selection, the menu follows the game's Steam language. This covers all labels, values, button prompts, error messages and decimal separators.
-
-**Earlier updates and bug fixes included in this release**
-
+- **v0.2.7** · Vines stay visible in both eyes as you turn your head. Walk speed no longer limits jump distance.
+- **v0.2.6** · The Chapter 2 fire hose follows your right hand and sprays while you hold the trigger.
+- **v0.2.5** · VR Settings appear in German when the game is set to German and in English otherwise.
 - **v0.2.4** · Holding the stick no longer causes automatic acceleration. A grip controls fast walking. Ladder movement stays aligned when you look around, and the camera limits sideways movement near detected walls.
 - **v0.2.3** · Fixed the unresponsive **Continue** screen and uneven head tracking when the desktop window loses focus while VR input stays active.
 - **v0.2.2** · Fixed a crash when rendering paint splashes near the Watchtower gate. The fix applies wherever the game uses the same paint renderer.

@@ -15,21 +15,9 @@ Kostenlose, inoffizielle OpenXR-Mod für [The Unfinished Swan auf Steam](https:/
 
 ## Updates
 
-**v0.2.7 · Ranken in beiden Augen und volle Sprungweite**
-
-- Kahle Ranken und Blätter verwenden jetzt eine gemeinsame Sichtbarkeitsprüfung für beide Augen. Das behebt den Fehler, bei dem ganze Gruppen nur in einem Auge sichtbar waren oder beim Kopfdrehen verschwanden.
-- Das Gehtempo begrenzt die Sprungweite nicht mehr. Schau von der Rankenwand zum Ziel, drücke **A** und halte den **linken Stick ganz nach vorne**. Nach der Landung gilt wieder das eingestellte Gehtempo. Der Schnellgehgriff ist für den Sprung optional.
-
-**v0.2.6 · Schlauch in Kapitel 2 (in v0.2.7 enthalten)**
-
-Die Düse folgt der rechten Hand und spritzt in die Richtung, in die du zielst. Halte den Abzug für einen durchgehenden Wasserstrahl, auch im Modus **Beim Loslassen**. Bei Trackingverlust stoppt das Wasser und die Düse verschwindet. Sobald die Hand wieder erkannt wird, den Abzug lösen und erneut drücken.
-
-**v0.2.5 · Die VR-Einstellungen folgen der Spielsprache**
-
-Bei deutscher Spielsprache erscheint das Menü auf Deutsch, bei allen anderen Sprachen auf Englisch. Bei automatischer Auswahl gilt die Steam-Sprache des Spiels. Die Umstellung umfasst alle Bezeichnungen, Werte, Tastenhinweise, Fehlermeldungen und Dezimaltrennzeichen.
-
-**Bereits enthaltene Updates und Fehlerbehebungen**
-
+- **v0.2.7** · Ranken bleiben beim Kopfdrehen in beiden Augen sichtbar. Die Sprungweite ist unabhängig vom Gehtempo.
+- **v0.2.6** · Der Schlauch in Kapitel 2 folgt der rechten Hand und spritzt, solange du den Abzug hältst.
+- **v0.2.5** · Bei deutscher Spielsprache erscheint das VR-Menü auf Deutsch, sonst auf Englisch.
 - **v0.2.4** · Längeres Halten des Sticks beschleunigt die Figur nicht mehr automatisch. Ein Griff schaltet auf Schnellgehen. Auf Leitern bleibt die Kletterrichtung beim Umsehen stabil. An erkannten Wänden begrenzt die Kamera die seitliche Bewegung.
 - **v0.2.3** · „Fortfahren“ reagiert wieder und die Kopfbewegung bleibt gleichmäßiger, wenn das PC-Fenster den Fokus verliert und die VR-Eingabe aktiv bleibt.
 - **v0.2.2** · Der Absturz durch Farbkleckse am Tor des Wachturms wurde behoben. Die Korrektur greift überall, wo das Spiel denselben Farbrenderer verwendet.
