@@ -1,8 +1,10 @@
 # The Unfinished Swan VR
 
-Kostenlose, inoffizielle OpenXR-Mod für [The Unfinished Swan auf Steam](https://store.steampowered.com/app/1206430/The_Unfinished_Swan/) · **Beta v0.2.7** · [English](README.md)
+Kostenlose, inoffizielle OpenXR-Mod für [The Unfinished Swan auf Steam](https://store.steampowered.com/app/1206430/The_Unfinished_Swan/) · **v0.2.9** · [English](README.md)
 
-**[SwanVR-0.2.7.zip herunterladen](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.7/SwanVR-0.2.7.zip)** · [Versionshinweise](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/tag/v0.2.7) · [Touch-Steuerung](#touch-steuerung) · [Problem melden](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/issues)
+**[SwanVR-0.2.9.zip herunterladen](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.9/SwanVR-0.2.9.zip)** · [Versionshinweise](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/tag/v0.2.9) · [Touch-Steuerung](#touch-steuerung) · [Problem melden](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/issues)
+
+Ich habe alle vier Kapitel in VR durchgespielt.
 
 ## Features
 
@@ -14,6 +16,9 @@ Kostenlose, inoffizielle OpenXR-Mod für [The Unfinished Swan auf Steam](https:/
 - **Direkt in der Brille einstellen.** Mit **Y** erreichst du alle neun Optionen. Mit **A** speicherst du sie auch für den nächsten Start.
 
 ## Updates
+
+- **v0.2.9** · Beim Bauen ist die erste Ecke auch ohne Zielpunkt schon vor dem Schuss sichtbar.
+- **v0.2.8** · Teleskope zoomen automatisch, der Plattformbau folgt der Hand und Spiegel berücksichtigen die Kopfneigung.
 
 - **v0.2.7** · Ranken bleiben beim Kopfdrehen in beiden Augen sichtbar. Die Sprungweite ist unabhängig vom Gehtempo.
 - **v0.2.6** · Der Schlauch in Kapitel 2 folgt der rechten Hand und spritzt, solange du den Abzug hältst.
@@ -33,7 +38,7 @@ Kostenlose, inoffizielle OpenXR-Mod für [The Unfinished Swan auf Steam](https:/
 Du brauchst die Windows-Version auf Steam (x64), eine aktive OpenXR-Laufzeit am PC und zwei Controller mit dem Oculus-Touch-Eingabeprofil. Die Mod ist für **Steam-Build 5622411**, `TUS.exe` 1.0.0.1 und Direct3D 11 ausgelegt.
 
 1. Spiel schließen. In Steam mit der rechten Maustaste auf **The Unfinished Swan → Verwalten → Lokale Dateien durchsuchen** klicken.
-2. Unter **Assets** die Datei **[SwanVR-0.2.7.zip](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.7/SwanVR-0.2.7.zip)** herunterladen. Die automatischen Quellcodearchive von GitHub enthalten nur die Anleitungen und Bilder.
+2. Unter **Assets** die Datei **[SwanVR-0.2.9.zip](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.9/SwanVR-0.2.9.zip)** herunterladen. Die automatischen Quellcodearchive von GitHub enthalten nur die Anleitungen und Bilder.
 3. Das ZIP so entpacken, dass `dinput8.dll` und der Ordner `SwanVR` direkt neben `TUS.exe` liegen. Der OpenXR-Loader ist enthalten. Falls eine andere Mod bereits eine `dinput8.dll` verwendet, vor dem Überschreiben abbrechen. Beim Aktualisieren von SwanVR die eigene `SwanVR/SwanVR.ini` behalten.
 4. Headset und Controller verbinden, dann in Steam auf **Spielen** klicken. Startoptionen sind nicht nötig. Falls die Brille erst später verbunden wird, das Spielfenster aktivieren und **F9** drücken.
 5. Geradeaus schauen und beide Sticktasten gleichzeitig drücken. Im Buch mit **A** bestätigen. Der erste Raum ist fast ganz weiß. Auf eine Wand zielen und den rechten Abzug drücken.
@@ -45,12 +50,15 @@ Du brauchst die Windows-Version auf Steam (x64), eine aktive OpenXR-Laufzeit am 
 | Linker Stick | In Blickrichtung gehen oder im Menü navigieren |
 | Rechter Stick nach links / rechts | Schrittweise drehen, anfangs um 30°. Zwischen Drehungen loslassen |
 | Rechter Abzug | Pro Druck einmal werfen. Beim Schlauch zum Spritzen halten, zum Stoppen loslassen |
-| X links | Düse an der Trommel aufnehmen oder zurücklegen |
+| X links | Schlauch aufnehmen oder zurücklegen, Teleskop benutzen oder verlassen |
+| Rechter Stick nach oben / unten | Automatischen Zoom im Teleskop übernehmen. Loslassen hält die Vergrößerung |
 | Linken Griff halten | Schnellgehen. Loslassen wechselt zum Gehtempo zurück |
 | Rechter Griff | Pause oder weiterspielen |
 | A / B | Springen oder bestätigen / zurück |
 | Y links | VR-Einstellungen öffnen. Im aktiven Spielfenster geht auch F8 |
 | Beide Sticktasten gleichzeitig | Ansicht neu zentrieren |
+
+**Plattformen in Kapitel 3** · Ziele mit der rechten Hand auf eine blaue Baufläche. Die grüne **1** folgt deiner Hand. Drücke den rechten Abzug, um sie zu setzen. Bewege die **2** zur gegenüberliegenden Ecke auf derselben Fläche und drücke erneut. Ziele seitlich auf die rosa Vorschau und lege mit dem dritten Druck die Tiefe fest. Das gilt auch im Modus **Beim Loslassen**.
 
 ## VR-Einstellungen
 

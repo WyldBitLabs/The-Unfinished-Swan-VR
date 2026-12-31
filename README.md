@@ -1,8 +1,10 @@
 # The Unfinished Swan VR
 
-Free, unofficial OpenXR mod for [The Unfinished Swan on Steam](https://store.steampowered.com/app/1206430/The_Unfinished_Swan/) · **Beta v0.2.7** · [Deutsch](README.de.md)
+Free, unofficial OpenXR mod for [The Unfinished Swan on Steam](https://store.steampowered.com/app/1206430/The_Unfinished_Swan/) · **v0.2.9** · [Deutsch](README.de.md)
 
-**[Download SwanVR-0.2.7.zip](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.7/SwanVR-0.2.7.zip)** · [Release notes](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/tag/v0.2.7) · [Touch Controls](#touch-controls) · [Report a problem](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/issues)
+**[Download SwanVR-0.2.9.zip](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.9/SwanVR-0.2.9.zip)** · [Release notes](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/tag/v0.2.9) · [Touch Controls](#touch-controls) · [Report a problem](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/issues)
+
+I’ve played through all four chapters in VR.
 
 ## Features
 
@@ -14,6 +16,9 @@ Free, unofficial OpenXR mod for [The Unfinished Swan on Steam](https://store.ste
 - **Change settings in the headset.** Press **Y** to adjust all nine options. Save with **A** to keep them for your next session.
 
 ## Updates
+
+- **v0.2.9** · The first platform corner is visible even with the aim dot off.
+- **v0.2.8** · Telescopes zoom automatically, platforms follow your hand and mirrors respect head tilt.
 
 - **v0.2.7** · Vines stay visible in both eyes as you turn your head. Walk speed no longer limits jump distance.
 - **v0.2.6** · The Chapter 2 fire hose follows your right hand and sprays while you hold the trigger.
@@ -33,7 +38,7 @@ Free, unofficial OpenXR mod for [The Unfinished Swan on Steam](https://store.ste
 You need the Windows x64 Steam game, an active PC OpenXR runtime and two controllers with the Oculus Touch input profile. This version targets **Steam build 5622411**, `TUS.exe` 1.0.0.1, Direct3D 11.
 
 1. Close the game. In Steam, right-click **The Unfinished Swan → Manage → Browse local files**.
-2. Download **[SwanVR-0.2.7.zip](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.7/SwanVR-0.2.7.zip)** under **Assets**. GitHub’s automatic source archives contain only the guides and screenshots.
+2. Download **[SwanVR-0.2.9.zip](https://github.com/WyldBitLabs/The-Unfinished-Swan-VR/releases/download/v0.2.9/SwanVR-0.2.9.zip)** under **Assets**. GitHub’s automatic source archives contain only the guides and screenshots.
 3. Extract the ZIP so that `dinput8.dll` and the `SwanVR` folder sit directly next to `TUS.exe`. The OpenXR loader is included. If another mod uses `dinput8.dll`, stop before overwriting it. When updating SwanVR, keep your own `SwanVR/SwanVR.ini`.
 4. Connect your headset and controllers, then press **Play** in Steam. No launch options are needed. If the headset connects late, focus the game window and press **F9**.
 5. Look straight ahead and click both sticks together. At the book, press **A** to confirm. The first room starts almost entirely white. Aim at a wall and squeeze the right trigger.
@@ -45,12 +50,15 @@ You need the Windows x64 Steam game, an active PC OpenXR runtime and two control
 | Left stick | Walk relative to your view or navigate menus |
 | Right stick left / right | Snap turn, 30° by default. Return to center between turns |
 | Right trigger | Throw once per press. With the hose, hold to spray and release to stop |
-| X on the left controller | Pick up the nozzle at the reel or put it back |
+| X on the left controller | Pick up or put down the hose, or enter or leave a telescope |
+| Right stick up / down | Take over the automatic telescope zoom. Release to hold the current view |
 | Left grip, held | Move faster. Release to return to walking speed |
 | Right grip | Pause or resume |
 | A / B | Jump or confirm / go back |
 | Y on the left controller | Open VR settings. F8 also works in the active game window |
 | Both stick clicks together | Recenter |
+
+**Building platforms in Chapter 3** · Point your right controller at a blue surface. The green **1** follows your hand. Press the right trigger to lock it in place, move **2** to the opposite corner on the same surface and press again. Aim at the side of the pink preview and press a third time to set the depth. This also works in **On release** mode.
 
 ## VR Settings
 
